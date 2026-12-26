@@ -9,8 +9,6 @@
 		"zpos"			"-1"
 		"wide"			"200"
 		"tall"			"35"
-
-
 		"visible"		"0"
 	}
 	
@@ -18,11 +16,12 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"BackgroundCustom"
-		"xpos"			"cs-0.5"
+		"xpos"			"200"
 		"ypos"			"5"
 		"zpos"			"-1"
 		"wide"			"200"
 		"tall"			"60"
+		"tall_minmode"  "f5"
 		"visible"		"1"
 
 		"border"				"rounded_trans_darkest_32x"
@@ -37,7 +36,7 @@
 		"fgcolor"		"TanLight"
 		"xpos"			"200"
 		"ypos"			"6"
-		"zpos"			"3"
+		"zpos"			"4"
 		"wide"			"200"
 		"tall"			"15"
 		"visible"		"1"
@@ -88,29 +87,6 @@
 			"visible"		"1"
 		}		
 	}
-	
-	"ProgressBar"
-	{
-		"ControlName"	"ScalableImagePanel"
-		"fieldName"		"ProgressBar"
-		"xpos"			"cs-0.5-1"
-		"ypos"			"20"
-		"zpos"			"3"
-		"wide"			"178"
-		"tall"			"10"
-
-		"visible"		"1"
-
-		"image"			"../HUD/tournament_panel_blu"
-		
-		"src_corner_height"	"22"				// pixels inside the image
-		"src_corner_width"	"22"
-	
-		"draw_corner_width"	"5"				// screen size of the corners ( and sides ), proportional
-		"draw_corner_height" 	"5"	
-
-		"proportionaltoparent"	"1"
-	}
 
 	"ProgressBarBG"
 	{
@@ -121,6 +97,7 @@
 		"zpos"			"-1"
 		"wide"			"182"
 		"tall"			"12"
+		"tall_minmode"	"6"
 		"visible"		"0"
 
 		"proportionaltoparent"	"1"
@@ -130,14 +107,39 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ProgressBarBGCustom"
-		"xpos"			"cs-0.5"
+		"xpos"			"209" // cs-0.5 seems to be buggy
 		"ypos"			"19"
+		"ypos_minmode"	"8"
 		"zpos"			"-1"
 		"wide"			"182"
-		"tall"			"12"
+		"tall"			"10"
 		"visible"		"1"
 
 		"border"				"ItemEffectMeterBG"
-		"proportionaltoparent"	"1"
+		"proportionaltoparent"	"0"
+	}
+	
+	"ProgressBar"
+	{
+		"ControlName"	"ScalableImagePanel"
+		"fieldName"		"ProgressBar"
+		"xpos"			"210"
+		"ypos"			"20"
+		"ypos_minmode"	"9"
+		"zpos"			"3"
+		"wide"			"178"
+		"tall"			"8"
+
+		"visible"		"1"
+
+		"image"			"../HUD/tournament_panel_blu"
+		
+		"src_corner_height"	"14"				// pixels inside the image
+		"src_corner_width"	"14"
+	
+		"draw_corner_width"	"4"				// screen size of the corners ( and sides ), proportional
+		"draw_corner_height" "4"	
+
+		"proportionaltoparent"	"0"
 	}
 }

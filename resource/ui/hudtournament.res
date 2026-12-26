@@ -135,7 +135,7 @@
 				{
 					"xpos"				"4"
 					"ypos"				"25"
-					"wide"			"48"
+					"wide"				"48"
 					"textAlignment"		"center"
 					"font"				"jua8"
 				}

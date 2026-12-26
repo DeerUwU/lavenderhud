@@ -1531,6 +1531,7 @@
 			"border_armed"				"rounded_dark_24x"
 		}
 	}
+
 	"StoreButton"
 	{
 		"ControlName"	"EditablePanel"

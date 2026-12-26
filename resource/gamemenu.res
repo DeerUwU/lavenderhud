@@ -19,9 +19,9 @@
 	"RefreshHudButton"
 	{
 		"label"			">"
-		"command"		"engine toggle mat_aaquality"
+		"command"		"engine toggle mat_aaquality; hud_reloadscheme"
 		"subimage" 		""
-		"tooltip" 		"Refresh Main Menu"
+		"tooltip" 		"Refresh Hud"
 	}
 	"MapItemtestButton"
 	{
@@ -38,6 +38,7 @@
 		"subimage" 		""
 		"tooltip" 		"Achievements"
 	}
+	
 	"StoreButton"
 	{
 		"label"			"J"
