@@ -133,7 +133,7 @@
 		"paintBackground"		"0"
 		"paintBorder"			"1"
 
-		"border"				"rounded_darkest_32x"
+		"border"				"rounded_darkest_32x_right"
 		"bgcolor_override"		"gravy_darkest"
 	}
 }

@@ -9,9 +9,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/null"
 			
-			"src_corner_height"		"0"				// pixels inside the image
+			"src_corner_height"		"0"
 			"src_corner_width"		"0"
-			"draw_corner_width"		"0"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"0"
 			"draw_corner_height" 	"0"	
 		}
 
@@ -22,14 +22,40 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"	
+		}
+		rounded_darkest_32x_left
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+			"paintfirst"			"1"
+			"color"					"gravy_darkest"
+			
+			"image"					"replay/thumbnails/borders/tintable_round_left_128x"
+			
+			"src_corner_height"		"128"			// pixels inside the image
+			"src_corner_width"		"128"
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"16"
+		}
+		rounded_darkest_32x_right
+		{
+			"bordertype"			"scalable_image"
+			"backgroundtype"		"2"
+			"paintfirst"			"1"
+			"color"					"gravy_darkest"
+			
+			"image"					"replay/thumbnails/borders/tintable_round_right_128x"
+			
+			"src_corner_height"		"128"			// pixels inside the image
+			"src_corner_width"		"128"
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"16"
 		}
 		rounded_darkest_24x
 		{
@@ -38,13 +64,11 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"12"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"12"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"12"	
 		}
 		rounded_dark_32x
@@ -55,11 +79,10 @@ Scheme
 			"color"					"gravy_dark"
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_dark_24x
@@ -70,11 +93,10 @@ Scheme
 			"color"					"gravy_dark"
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"12"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"12"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"12"
 		}
 		
@@ -87,9 +109,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_light_32x
@@ -101,9 +123,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_offwhite_32x
@@ -115,9 +137,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_primary_32x
@@ -129,9 +151,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_primary_24x
@@ -143,9 +165,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"12"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"12"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"12"
 		}
 		rounded_primary_light_32x
@@ -157,9 +179,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_primary_light_24x
@@ -171,9 +193,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"12"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"12"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"12"
 		}
 		rounded_primary_dark_32x
@@ -185,9 +207,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_primary_dark_24x
@@ -199,9 +221,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"12"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"12"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"12"
 		}
 		rounded_blu_32x
@@ -213,9 +235,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_red_32x
@@ -227,9 +249,9 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
-			"draw_corner_width"		"16"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_width"		"16"			// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"16"
 		}
 		rounded_darkest_16x
@@ -241,7 +263,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"	
@@ -254,9 +276,8 @@ Scheme
 			"color"					"gravy_dark"
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -271,7 +292,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -285,7 +306,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -299,7 +320,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -313,7 +334,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -327,7 +348,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -341,7 +362,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -355,7 +376,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -369,7 +390,7 @@ Scheme
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
 			
-			"src_corner_height"		"128"				// pixels inside the image
+			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
 			"draw_corner_width"		"8"				// screen size of the corners ( and sides ), proportional
 			"draw_corner_height" 	"8"
@@ -384,9 +405,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -400,9 +419,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -416,9 +433,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -432,9 +447,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_darkest"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -476,9 +489,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_dark"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -492,9 +503,7 @@ Scheme
 			"paintfirst"			"1"
 			"color"					"gravy_grey"
 			
-			//"image"					"replay/thumbnails/borders/deer_button"
 			"image"					"replay/thumbnails/borders/tintable_round_trans"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"				// pixels inside the image
 			"src_corner_width"		"128"
@@ -725,7 +734,6 @@ Scheme
 			"color"					"gravy_dark"
 			
 			"image"					"replay/thumbnails/borders/tintable_round_256x"
-			// "image"					"replay/thumbnails/borders/tintable_test_512x"
 			
 			"src_corner_height"		"128"			// pixels inside the image
 			"src_corner_width"		"128"
@@ -785,7 +793,6 @@ Scheme
 			"paintfirst"			"1"
 			"color" 				"gravy_primary"
 			
-			//"image"					"replay/thumbnails/borders/tintable_round_256x"
 			"image"					"replay/thumbnails/borders/outline_round_thick_256x"
 			
 			"src_corner_height"		"128"			// pixels inside the image
@@ -801,7 +808,6 @@ Scheme
 			"paintfirst"			"1"
 			"color" 				"gravy_primary_light"
 			
-			//"image"					"replay/thumbnails/borders/tintable_round_256x"
 			"image"					"replay/thumbnails/borders/outline_round_thick_256x"
 			
 			"src_corner_height"		"128"			// pixels inside the image

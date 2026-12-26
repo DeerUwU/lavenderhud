@@ -1,20 +1,20 @@
-#base "../../cfg/#deerhud_custom.txt"		//windows
-#base "../../../../cfg/#deerhud_custom.txt"	//linux
+#base "../../cfg/#lavhud_custom.txt"		//windows
+#base "../../../../cfg/#lavhud_custom.txt"	//linux
 
 
 "Resource/UI/Scoreboard.res"
 {	
-	Shader
+	BlurShader
 	{
 		"ControlName"	"ImagePanel"
-		"fieldName"		"Shader"
+		"fieldName"		"BlurShader"
 		"xpos"			"0"
 		"ypos"			"0"
 		"zpos"			"-10000"
 		"wide"			"f0"
 		"tall"			"480"
 		"scaleimage"	"1"
-		"visible"		"1"
+		//"visible"		"1"
 		"image"			"replay/thumbnails/shaders/blur"
 	}
 	"DarkBG"
@@ -488,7 +488,6 @@
 		"tall"			"218"
 
 		"visible"		"1"
-
 
 		"autoresize"	"3"
 		"linespacing"	"16"

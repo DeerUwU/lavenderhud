@@ -130,7 +130,7 @@
 		"visible"				"1"
 		"proportionaltoparent"	"1"
 
-		"border"				"rounded_darkest_32x"
+		"border"				"rounded_darkest_32x_left"
 		"bgcolor_override"		"blank"
 	}
 }

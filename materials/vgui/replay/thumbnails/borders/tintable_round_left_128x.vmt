@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$baseTexture" 	"vgui\replay\thumbnails\borders\tintable_round_left_128x"
+	
+	"$translucent" 1
+	"$ignorez" 1
+	"$vertexcolor" 1
+}

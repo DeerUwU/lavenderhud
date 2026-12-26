@@ -28,7 +28,7 @@
 		"tall"					"f0"
 		"visible"				"1"
 		"paintBackground"		"0"
-		"border"				"rounded_darkest_32x"
+		"border"				"rounded_darkest_32x_left"
 		"proportionaltoparent"	"1"
 	}
 

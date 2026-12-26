@@ -14,6 +14,7 @@
 		
 		"verbose"			"1"
 	}
+
 	
 	"PopFileLabel"
 	{
@@ -68,14 +69,27 @@
 		}
 	}
 	
-	"PlayerListBackgroundCustom"
+	"PlayerListBGCustom"
 	{
 		"ControlName"	"EditablePanel"
-		"fieldName"		"PlayerListBackgroundCustom"
+		"fieldName"		"PlayerListBGCustom"
 		"xpos"			"cs-0.5"
 		"ypos"			"75"
 		"zpos"			"-1"
-		"wide"			"633"
+		"wide"			"520"
+		"tall"			"150"
+		"visible"		"1"
+
+		"border"		"rounded_trans_darkest_32x"
+	}
+	"PlayerListBGCustom2"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"PlayerListBGCustom2"
+		"xpos"			"cs-0.5"
+		"ypos"			"75"
+		"zpos"			"-2"
+		"wide"			"520"
 		"tall"			"150"
 		"visible"		"1"
 
@@ -88,11 +102,12 @@
 		"fieldName"		"MvMPlayerList"
 		"xpos"			"cs-0.5"
 		"ypos"			"79"
-		"wide"			"550"
+		"wide"			"520"
 		"tall"			"150"
 		"visible"		"1"
 		"autoresize"	"3"
-		"linespacing"	"22"
+		"linespacing"	"16"
+		"linegap"		"0"
 		"textcolor"		"White"
 		"font"			"jua10"
 	}
@@ -103,7 +118,7 @@
 		"fieldName"		"CreditStatsContainer"
 		"xpos"			"cs-0.5"
 		"ypos"			"230"
-		"wide"			"f0"
+		"wide"			"520"
 		"tall"			"205"
 		"visible"		"1"
 		
@@ -114,18 +129,32 @@
 			"xpos"			"0"
 			"ypos"			"0"
 			"zpos"			"-1"
-			"wide"			"400"
+			"wide"			"f0"
 			"tall"			"135"
 			"visible"		"0"
 		}
-		"CreditStatsBackgroundCustom"
+		"CreditStatsBGCustom"
 		{
 			"ControlName"	"EditablePanel"
-			"fieldName"		"CreditStatsBackgroundCustom"
+			"fieldName"		"CreditStatsBGCustom"
 			"xpos"			"cs-0.5"
 			"ypos"			"0"
 			"zpos"			"-1"
-			"wide"			"633"
+			"wide"			"f0"
+			"tall"			"135"
+			"visible"		"1"
+
+			"border"				"rounded_trans_darkest_32x"
+			"proportionaltoparent"	"1"
+		}
+		"CreditStatsBGCustom2"
+		{
+			"ControlName"	"EditablePanel"
+			"fieldName"		"CreditStatsBGCustom2"
+			"xpos"			"cs-0.5"
+			"ypos"			"0"
+			"zpos"			"-2"
+			"wide"			"f0"
 			"tall"			"135"
 			"visible"		"1"
 
@@ -141,7 +170,7 @@
 			"labelText"		"#TF_PVE_Currency"
 			"textAlignment" "center"
 			"xpos"			"cs-0.5"
-			"ypos"			"-10"
+			"ypos"			"0"
 			"wide"			"100"
 			"tall"			"35"
 			"fgcolor"		"gravy_primary"

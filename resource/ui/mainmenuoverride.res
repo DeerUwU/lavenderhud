@@ -263,15 +263,15 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"CycleRankTypeButton"
-		// "xpos"			"cs-0.5-44"
-		"xpos"			"9999"
+		"xpos"			"cs-0.5-44"
+		//"xpos"			"0"
 		"ypos"			"cs-0.5-134"
 		"wide"			"15"
 		"tall"			"15"
 
 		"pinCorner"		"3"
-		"visible"		"0"
-		"enabled"		"0"
+		"visible"		"1"
+		"enabled"		"1"
 
 		"textinsetx"	"25"
 		"labelText"		""

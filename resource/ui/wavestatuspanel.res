@@ -112,6 +112,20 @@
 		"proportionaltoparent"	"1"
 	}
 
+	"ProgressBarBG"
+	{
+		"ControlName"	"EditablePanel"
+		"fieldName"		"ProgressBarBG"
+		"xpos"			"cs-0.5"
+		"ypos"			"19"
+		"zpos"			"-1"
+		"wide"			"182"
+		"tall"			"12"
+		"visible"		"0"
+
+		"proportionaltoparent"	"1"
+	}
+
 	"ProgressBarBGCustom"
 	{
 		"ControlName"	"EditablePanel"

@@ -206,7 +206,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"ShowButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Show"
 					"textAlignment"	"center"
@@ -235,7 +235,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"HideButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Hide"
 					"textAlignment"	"center"
@@ -303,7 +303,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"ShowButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Show"
 					"textAlignment"	"center"
@@ -332,7 +332,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"HideButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Hide"
 					"textAlignment"	"center"
@@ -400,7 +400,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"ShowButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"On"
 					"textAlignment"	"center"
@@ -429,7 +429,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"HideButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Off"
 					"textAlignment"	"center"
@@ -491,7 +491,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"		"Description"
-					"font"			"Jua12"
+					"font"			"jua12"
 					"fgcolor"		"gravy_primary_light"
 					"labelText"		"Viewmodel Style"
 					"textAlignment"	"west"
@@ -511,11 +511,11 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"OffButton"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"Off"
 					"textAlignment"			"center"
-					"xpos"					"5"
+					"xpos"					"cs-1-49"
 					"ypos"					"25"
 					"wide"					"75"
 					"tall"					"20"
@@ -540,7 +540,7 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"TransparentButton"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"Transparent"
 					"textAlignment"			"center"
@@ -569,11 +569,11 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"SolidButton"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"Solid"
 					"textAlignment"			"center"
-					"xpos"					"rs1-5"
+					"xpos"					"c49"
 					"ypos"					"25"
 					"wide"					"75"
 					"tall"					"20"
@@ -633,7 +633,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"		"Description"
-					"font"			"Jua12"
+					"font"			"jua12"
 					"fgcolor"		"gravy_primary_light"
 					"labelText"		"If you use 4:3 or 4:10, enable this. 16:9 is the default"
 					"textAlignment"	"west"
@@ -653,7 +653,7 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"4x3Button"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"4:3"
 					"textAlignment"			"center"
@@ -682,7 +682,7 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"16x10Button"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"4:10"
 					"textAlignment"			"center"
@@ -711,7 +711,7 @@
 				{
 					"ControlName"			"CExButton"
 					"fieldName"				"16x9Button"
-					"font"					"Jua15"
+					"font"					"jua15"
 					"fgcolor"				"gravy_primary"
 					"labelText"				"16:9"
 					"textAlignment"			"center"
@@ -739,10 +739,10 @@
 			} // end Shader setting
 
 			
-			"ShaderSettingPanel"
+			"BlurSettingPanel"
 			{
 				"ControlName"		"EditablePanel"
-				"fieldName"			"ShaderSettingPanel"
+				"fieldName"			"BlurSettingPanel"
 				"xpos"				"cs-0.5"
 				"ypos"				"210" 
 				"zpos"				"1"
@@ -753,9 +753,119 @@
 				"visible"			"1"
 				"proportionaltoparent"	"1"
 
-				// "pin_to_sibling"		"UseMatchHudPanel"
-				// "pin_to_sibling_corner"	"PIN_CENTER_BOTTOM"
-				// "pin_corner_to_sibling"	"PIN_CENTER_TOP"
+				"Title"
+				{
+					"ControlName"	"CExLabel"
+					"fieldName"		"Title"
+					"font"			"sugar-20"
+					"fgcolor"		"gravy_primary"
+					"labelText"		"Scoreboard Blur"
+					"textAlignment"	"center"
+					"xpos"			"0"
+					"ypos"			"0"
+					"zpos"			"2"
+					"wide"			"f0"
+					"tall"			"20"
+
+					"visible"		"1"
+
+					"proportionaltoparent"	"1"
+				}
+				"Description"
+				{
+					"ControlName"	"CExLabel"
+					"fieldName"		"Description"
+					"font"			"jua12"
+					"fgcolor"		"gravy_primary_light"
+					"labelText"		"Disable if you're experiencing lag on the scoreboard screen."
+					"textAlignment"	"west"
+					"wrap"			"1"
+					"xpos"			"cs-0.5"
+					"ypos"			"17"
+					"zpos"			"2"
+					"wide"			"f10"
+					"tall"			"20"
+
+					"visible"		"1"
+
+					"proportionaltoparent"	"1"
+				}
+
+				"OnButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"OnButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		"On"
+					"textAlignment"	"center"
+					"xpos"			"cs-1-4"
+					"ypos"			"40"
+					"wide"			"100"
+					"tall"			"20"
+
+					"paintbackground"		"0"
+					"paintborder"			"1"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; lav_scoreboard_blur_on;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"border_default"			"rounded_darkest_16x"
+					"border_armed"				"rounded_primary_16x"
+
+					"visible"				"1"
+				}
+				"OffButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"OffButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		"Off"
+					"textAlignment"	"center"
+					"xpos"			"c4"
+					"ypos"			"40"
+					"wide"			"100"
+					"tall"			"20"
+
+					"paintbackground"		"0"
+					"paintborder"			"1"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; lav_scoreboard_blur_off;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"border_default"			"rounded_darkest_16x"
+					"border_armed"				"rounded_primary_16x"
+
+					"visible"				"1"
+				}
+			} // end Blur setting
+
+
+
+			"ShaderSettingPanel"
+			{
+				"ControlName"		"EditablePanel"
+				"fieldName"			"ShaderSettingPanel"
+				"xpos"				"cs-0.5"
+				"ypos"				"280" 
+				"zpos"				"1"
+				"wide"				"f16"
+				"tall"				"65"
+				"border"			"rounded_dark_24x"
+
+				"visible"			"1"
+				"proportionaltoparent"	"1"
 
 				"Title"
 				{
@@ -779,7 +889,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"		"Description"
-					"font"			"Jua12"
+					"font"			"jua12"
 					"fgcolor"		"gravy_primary_light"
 					"labelText"		"warning: shaders may cause visual bugs like a black screen."
 					"textAlignment"	"west"
@@ -795,11 +905,12 @@
 					"proportionaltoparent"	"1"
 				}
 
+
 				"ChromaticButton"
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"ChromaticButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Chromatic"
 					"textAlignment"	"center"
@@ -828,7 +939,7 @@
 				{
 					"ControlName"	"CExButton"
 					"fieldName"		"NoneButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Off"
 					"textAlignment"	"center"
@@ -856,12 +967,15 @@
 			} // end Shader setting
 
 
+
+
+
 			"LinkPanel"
 			{
 				"ControlName"		"EditablePanel"
 				"fieldName"			"LinkPanel"
 				"xpos"				"cs-0.5"
-				"ypos"				"280"
+				"ypos"				"350"
 				"zpos"				"1"
 				"wide"				"f16"
 				"tall"				"65"
@@ -896,7 +1010,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"		"Description"
-					"font"			"Jua12"
+					"font"			"jua12"
 					"fgcolor"		"gravy_primary_light"
 					"labelText"		"If you enjoy my work, please consider supporting me :3"
 					"textAlignment"	"west"
@@ -916,7 +1030,7 @@
 				{
 					"ControlName"	"CExImageButton"
 					"fieldName"		"GithubButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Github"
 					"textAlignment"	"center"
@@ -963,7 +1077,7 @@
 				{
 					"ControlName"	"CExImageButton"
 					"fieldName"		"KofiButton"
-					"font"			"Jua15"
+					"font"			"jua15"
 					"fgcolor"		"gravy_primary"
 					"labelText"		"Ko-fi"
 					"textAlignment"	"center"
