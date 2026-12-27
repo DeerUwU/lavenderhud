@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$baseTexture" 	"vgui\replay\thumbnails\misc\screenshot_upward_small"
+	"$translucent" 	1
+	"$ignorez" 		1
+	"$vertexcolor" 	1
+}

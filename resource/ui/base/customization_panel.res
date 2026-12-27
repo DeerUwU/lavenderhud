@@ -967,6 +967,195 @@
 			} // end Shader setting
 
 
+			"ChatPosSettingPanel"
+			{
+				"ControlName"		"EditablePanel"
+				"fieldName"			"ChatPosSettingPanel"
+				"xpos"				"cs-0.5"
+				"ypos"				"350" 
+				"zpos"				"1"
+				"wide"				"f16"
+				"tall"				"70"
+				"border"			"rounded_dark_24x"
+
+				"visible"			"1"
+				"proportionaltoparent"	"1"
+
+				"Title"
+				{
+					"ControlName"	"CExLabel"
+					"fieldName"		"Title"
+					"font"			"sugar-20"
+					"fgcolor"		"gravy_primary"
+					"labelText"		"Chat Position"
+					"textAlignment"	"center"
+					"xpos"			"0"
+					"ypos"			"0"
+					"zpos"			"2"
+					"wide"			"f0"
+					"tall"			"20"
+
+					"visible"		"1"
+
+					"proportionaltoparent"	"1"
+				}
+
+				"BGImage"
+				{
+					"ControlName"			"ImagePanel"
+					"fieldName"				"BGImage"
+					"xpos"					"cs-0.5"
+					"ypos"					"20"
+					"zpos"					"0"
+					"wide"					"80"
+					"tall"					"45"
+					"visible"				"1"
+					"image"					"replay/thumbnails/misc/screenshot_upward_small"
+					"scaleImage"			"1"
+					"proportionaltoparent"	"1"
+				}	
+				"BGImageRounding"
+				{
+					"ControlName"			"EditablePanel"
+					"fieldName"				"BGImageRounding"
+					"xpos"					"cs-0.5"
+					"ypos"					"20"
+					"zpos"					"1"
+					"wide"					"80"
+					"tall"					"45"
+					"visible"				"1"
+					"scaleImage"			"1"
+					"paintBorder"			"1"
+					"border"				"rounded_inner_dark"
+					"proportionaltoparent"	"1"
+				}	
+
+
+				"TopLeftButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"TopLeftButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		""
+					"textAlignment"	"center"
+					"xpos"			"cs-0.5-28"
+					"ypos"			"27"
+					"zpos"			"2"
+					"wide"			"22"
+					"tall"			"10"
+
+					"paintbackground"		"1"
+					"paintborder"			"0"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; dh_chatpos_topleft;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"defaultBgColor_override"	"gravy_primary_dark"
+					"armedBgColor_override"		"gravy_primary"
+
+					"visible"				"1"
+				}
+
+				"BottomLeftButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"BottomLeftButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		""
+					"textAlignment"	"center"
+					"xpos"			"cs-0.5-28"
+					"ypos"			"46"
+					"zpos"			"2"
+					"wide"			"22"
+					"tall"			"10"
+
+					"paintbackground"		"1"
+					"paintborder"			"0"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; dh_chatpos_bottomleft;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"defaultBgColor_override"	"gravy_primary_dark"
+					"armedBgColor_override"		"gravy_primary"
+
+					"visible"				"1"
+				}
+
+				"TopRightButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"TopRightButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		""
+					"textAlignment"	"center"
+					"xpos"			"cs-0.5+28"
+					"ypos"			"27"
+					"zpos"			"2"
+					"wide"			"22"
+					"tall"			"10"
+
+					"paintbackground"		"1"
+					"paintborder"			"0"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; dh_chatpos_topright;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"defaultBgColor_override"	"gravy_primary_dark"
+					"armedBgColor_override"		"gravy_primary"
+
+					"visible"				"1"
+				}
+
+				"BottomRightButton"
+				{
+					"ControlName"	"CExButton"
+					"fieldName"		"BottomRightButton"
+					"font"			"jua15"
+					"fgcolor"		"gravy_primary"
+					"labelText"		""
+					"textAlignment"	"center"
+					"xpos"			"cs-0.5+28"
+					"ypos"			"46"
+					"zpos"			"2"
+					"wide"			"22"
+					"tall"			"10"
+
+					"paintbackground"		"1"
+					"paintborder"			"0"
+					"proportionaltoparent"	"1"
+					"actionsignallevel"		"4"
+					"command"				"engine exec lavhud; dh_chatpos_bottomright;		exec lavhud_save;exec lavhud_generate; hud_reloadscheme"
+
+					"sound_armed"				"ui/ui_select.wav"
+					"sound_depressed"			"ui/ui_decide.wav"
+
+					"defaultFgColor_override"	"gravy_primary"
+					"armedFgColor_override"		"gravy_darkest"
+					"defaultBgColor_override"	"gravy_primary_dark"
+					"armedBgColor_override"		"gravy_primary"
+
+					"visible"				"1"
+				}
+
+			} // end Chatpos setting
 
 
 
@@ -975,7 +1164,7 @@
 				"ControlName"		"EditablePanel"
 				"fieldName"			"LinkPanel"
 				"xpos"				"cs-0.5"
-				"ypos"				"350"
+				"ypos"				"425"
 				"zpos"				"1"
 				"wide"				"f16"
 				"tall"				"65"

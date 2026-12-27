@@ -1,12 +1,15 @@
-// copied from angelhud :3
+#base "../../cfg/#lavhud_custom.txt"		//windows
+#base "../../../../cfg/#lavhud_custom.txt"	//linux
+
+// based on the chat from angelhud :3
 "Resource/UI/BaseChat.res"
 {	
 	"HudChat"
 	{
 		"ControlName"								"EditablePanel"
 		"fieldName"									"HudChat"
-		"xpos"										"2"
-		"ypos"										"40"
+		////"xpos"									"2"
+		////"ypos"									"300"
 		"zpos"										"9"
 		"wide"										"260"
 		"tall"										"130"
@@ -52,10 +55,6 @@
 		"paintbackground"							"0"
 		"paintborder"								"1"
 
-		// "border_default"							"rounded_dark_16x"
-		// "defaultBgColor_override"					"0 0 0 125"
-		// "armedBgColor_override"						"0 0 0 200"
-		// "depressedBgColor_override"					"0 0 0 200"
 		"sound_armed"		"ui/ui_check_small.wav"
 		"sound_depressed"	"ui/ui_equipout.wav"
 
